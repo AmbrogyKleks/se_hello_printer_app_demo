@@ -30,7 +30,8 @@ long_line_column=72
 current_page=2
 FILE_NAME_0=496;None;0;EUTF-8;1;1;0;%2Fhome%2Fmolekmi%2Fworkspace%2Fse_hello_printer_app_demo%2F.gitignore;0;4
 FILE_NAME_1=207;Python;0;EUTF-8;1;1;0;%2Fhome%2Fmolekmi%2Fworkspace%2Fse_hello_printer_app_demo%2Fhello_world%2Fviews.py;0;4
-FILE_NAME_2=515;Python;0;EUTF-8;1;1;0;%2Fhome%2Fmolekmi%2Fworkspace%2Fse_hello_printer_app_demo%2Ftest%2Ftest_views.py;0;4
+FILE_NAME_2=482;Python;0;EUTF-8;1;1;0;%2Fhome%2Fmolekmi%2Fworkspace%2Fse_hello_printer_app_demo%2Ftest%2Ftest_views.py;0;4
+FILE_NAME_3=576;Python;0;EUTF-8;1;1;0;%2Fhome%2Fmolekmi%2Fworkspace%2Fse_hello_printer_app_demo%2Fhello_world%2Fformater.py;0;4
 
 [VTE]
 last_dir=/home/molekmi
